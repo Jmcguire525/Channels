@@ -114,6 +114,12 @@ http://10.10.10.50:8089/devices/ANY/channels/297/stream.mpg?format=ts&codec=copy
 #EXTINF:-1 channel-id="Tennis" tvg-id="299" tvg-chno="299" tvg-logo="https://tmsimg.fancybits.co/assets/s60316_ll_h15_ab.png?w=360&h=270" tvc-guide-stationid="60316" tvg-name="TENISHD" group-title="HD",TENNIS CHANNEL
 http://10.10.10.50:8089/devices/ANY/channels/299/stream.mpg?format=ts&codec=copy
 
+#EXTINF:-1 channel-id="HLN" tvg-id="340" tvg-chno="340" tvg-logo="https://tmsimg.fancybits.co/assets/s64549_ll_h15_ab.png?w=360&h=270" tvc-guide-stationid="64549" tvg-name="HLNHD" group-title="HD",HLN
+http://10.10.10.50:8089/devices/ANY/channels/340/stream.mpg?format=ts&codec=copy
+
+#EXTINF:-1 channel-id="CNN" tvg-id="342" tvg-chno="342" tvg-logo="https://tmsimg.fancybits.co/assets/s58646_ll_h15_ac.png?w=360&h=270" tvc-guide-stationid="58646" tvg-name="CNNHD" group-title="HD",CNN
+http://10.10.10.50:8089/devices/ANY/channels/342/stream.mpg?format=ts&codec=copy
+
 #EXTINF:-1 channel-id="MSNBC" tvg-id="346" tvg-chno="346" tvg-logo="https://tmsimg.fancybits.co/assets/s64241_ll_h15_ab.png?w=360&h=270" tvc-guide-stationid="64241" tvg-name="MNBC" group-title="HD",MSNBC
 http://10.10.10.50:8089/devices/ANY/channels/346/stream.mpg?format=ts&codec=copy
 
