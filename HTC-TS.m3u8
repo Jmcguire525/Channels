@@ -117,6 +117,12 @@ http://10.1.1.20:8089/devices/ANY/channels/52/stream.mpg?format=ts&codec=copy
 #EXTINF:-1 channel-id="Tennis" tvg-id="299" tvg-chno="299" tvg-logo="https://tmsimg.fancybits.co/assets/s60316_ll_h15_ab.png?w=360&h=270" tvc-guide-stationid="60316" tvg-name="TENISHD" group-title="HD",TENNIS CHANNEL
 http://10.1.1.20:8089/devices/ANY/channels/76/stream.mpg?format=ts&codec=copy
 
+#EXTINF:-1 channel-id="HLN" tvg-id="340" tvg-chno="340" tvg-logo="https://tmsimg.fancybits.co/assets/s64549_ll_h15_ac.png?w=360&h=270" tvc-guide-stationid="64549" tvg-name="HLNHD" group-title="HD",HEADLINE NEWS H
+http://10.1.1.20:8089/devices/ANY/channels/3/stream.mpg?format=ts&codec=copy
+
+#EXTINF:-1 channel-id="CNN" tvg-id="342" tvg-chno="342" tvg-logo="https://tmsimg.fancybits.co/assets/s58646_ll_h15_ac.png?w=360&h=270" tvc-guide-stationid="58646" tvg-name="CNNHD" group-title="HD",CNN HD
+http://10.1.1.20:8089/devices/ANY/channels/26/stream.mpg?format=ts&codec=copy
+
 #EXTINF:-1 channel-id="Fox News" tvg-id="344" tvg-chno="344" tvg-logo="https://tmsimg.fancybits.co/assets/s60179_ll_h15_ab.png?w=360&h=270" tvc-guide-stationid="60179" tvg-name="FNCHD" group-title="HD",FOX NEWS HD
 http://10.1.1.20:8089/devices/ANY/channels/61/stream.mpg?format=ts&codec=copy
 
