@@ -76,7 +76,7 @@ http://10.1.1.20:8089/devices/ANY/channels/29/stream.mpg?format=ts&codec=copy
 http://10.1.1.20:8089/devices/ANY/channels/160/stream.mpg?format=ts&codec=copy
 
 #EXTINF:-1 channel-id=“ACC” tvg-id=“282” tvg-chno=“282” tvg-logo="https://tmsimg.fancybits.co/assets/s111871_ll_h15_ac.png?w=360&h=270" tvc-guide-stationid="111871" tvg-name="ACC" group-title="HD",ACCNET
-http://10.1.1.20:8089/devices/ANY/channels/67/stream.mpg?format=ts&codec=copy
+http://10.1.1.20:8089/devices/ANY/channels/867/stream.mpg?format=ts&codec=copy
 
 #EXTINF:-1 channel-id=“ESPNU” tvg-id=“283” tvg-chno=“283” tvg-logo="https://tmsimg.fancybits.co/assets/s60696_ll_h15_aa.png?w=360&h=270" tvc-guide-stationid="60696" tvg-name="ESPNUHD" group-title="HD",ESPNU
 http://10.1.1.20:8089/devices/ANY/channels/162/stream.mpg?format=ts&codec=copy
